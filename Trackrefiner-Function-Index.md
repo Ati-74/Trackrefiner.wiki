@@ -146,9 +146,3 @@ contain the root `toctree` directive. -->
     * [`determine_final_cell_type()`](modules.md#fluorescenceIntensity.determine_final_cell_type)
     * [`get_fluorescence_intensity_columns()`](modules.md#fluorescenceIntensity.get_fluorescence_intensity_columns)
     * [`mark_cell_types_by_intensity()`](modules.md#fluorescenceIntensity.mark_cell_types_by_intensity)
-
-# Indices and tables
-
-* [Index](genindex.md)
-* [Module Index](py-modindex.md)
-* [Search Page](search.md)
