@@ -39,11 +39,11 @@ The ratio of the length of a daughter bacterium to its mother during a division.
 The ratio of the total length of all daughters to the length of the mother bacterium.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
-**Max_Daughter_Length_To_Mother**
+### Max_Daughter_Length_To_Mother
 The ratio of the maximum length of the daughters to the length of the mother bacterium.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
-**Avg_Daughters_Trajectory_X**
+### Avg_Daughters_Trajectory_X
 The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_X</a> of the daughter bacteria in a division.
    - Assigned to the mother in the record for the **last time step** of its lifecycle.
 
