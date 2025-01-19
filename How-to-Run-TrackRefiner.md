@@ -24,6 +24,7 @@ Path to a folder containing `.npy` files generated from segmentation by CellProf
 #### Neighbor CSV File
 -   CLI Parameter: -n, --neighbor_csv
 -   GUI Label: Neighbor CSV File
+
 Path to the CSV file containing bacterial neighbor information.
 
 
