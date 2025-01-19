@@ -6,6 +6,7 @@ Here's how you can set it up:
 Create a new environment named Trackrefiner by running the following command in your terminal:
 ```
 conda create -n Trackrefiner
+conda activate Trackrefiner
 ```
 
 ### Clone the TrackRefiner Repository
