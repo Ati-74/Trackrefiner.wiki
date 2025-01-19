@@ -56,7 +56,7 @@ True if the bacterium's lifecycle ends before the dataset's last frame and it do
    - This value is only set in the record corresponding to the **last time step** of the bacterium's life history.
 
 ### Unexpected_Beginning
-True if the bacterium does not have a source link from the previous time step and appears after the first time step.
+True if the bacterium does not have a source from the previous time step and appears after the first time step.
    - This value is only set in the record corresponding to the **first time step** of the bacterium's life history.
 
 ### Life_History
