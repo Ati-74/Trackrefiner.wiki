@@ -70,6 +70,6 @@ The smallest displacement among the center and endpoints between:
 **Unit**: micrometer
 
 **Note**: This value is set to **NaN** for:
-   - Daughter bacteria at the moment of division.
+   - Daughter - Mother division link.
    - Unexpected beginning Bacteria.
-   - Bacteria in the dataset's first time step.
+   - Bacteria in the first time step of dataset.
