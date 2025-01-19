@@ -45,11 +45,11 @@ The ratio of the maximum length of the daughters to the length of the mother bac
 
 ### Avg_Daughters_Trajectory_X
 The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_X</a> of the daughter bacteria in a division.
-   - Assigned to the mother in the record for the **last time step** of its lifecycle.
+   - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 ### Avg_Daughters_Trajectory_Y
 The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_Y</a> of the daughter bacteria in a division.
-   - Assigned to the mother in the record for the **last time step** of its lifecycle.
+   - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 ### Unexpected_End
 True if the bacterium's lifecycle ends before the dataset's last frame and it does not divide.
