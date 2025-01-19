@@ -73,3 +73,131 @@ The smallest displacement among the center and endpoints between:
    - Daughter - Mother division link.
    - Unexpected beginning Bacteria.
    - Bacteria in the first time step of dataset.
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Bacteria_Slope
+The slope of the line formed by the bacterium's endpoints.
+
+**Note:** For vertical lines, this value is set to NaN.
+
+### Slope_Bac_Bac
+The orientation angle between:
+   - The Bacteria_Slope of the target bacterium and the source bacterium in a continuity link
+   - The daughter bacterium and the mother bacterium in a division link
+
+**Unit**: degrees
+
+**Note**: 
+   - For bacteria in the **first time step of the dataset** or **unexpected beginnings**, this value is **NaN**.
+   - For bacteria where the Bacteria_Slope is **0**, the value is **90°**.
+
+### Length_Change_Ratio
+The ratio of the target bacterium's length to the source bacterium's length in a continuity link.
+**Note**: The value is set to **NaN** for:
+   - Daughter bacteria at the moment of division.
+   - Unexpected beginning bacteria.
+   - Bacteria in the first time step of datase
+   - Bacteria with a Life_History of 1.
+
+### Direction_Of_Motion
+The angle of motion is defined by the line connecting the center of a continuity link (target - source) or a division link (daughter - mother).
+
+**Unit**: radians
+
+**Note**: The value is set to **NaN** for **unexpected beginning bacteria** or bacteria in the **first time step** of dataset.
+
+### Average_Length_Change_Ratio
+The average Length_Change_Ratio of a bacterium over its life.
+**Note**: For bacteria with a Life_History of **1**, this value is set to **NaN**.
+
+### Cell_Age
+The age of a bacterium since its birth, measured in time steps.
+
+### Radius
+Half the minor axis length of the bacterium.
+
+### Time
+Represents the time step multiplied by the interval time, indicating the corresponding real time.
+
+### Dir
+A unit vector representing the orientation of the bacterium:
+   - [cos("AreaShape_Orientation"), sin("AreaShape_Orientation")].
+
+### Start_Vol
+The length of the bacterium at the **first time step** of its life.
+
+**Note**: This value is set for all records associated with the bacterium's lifecycle.
+
+### Target_Vol
+The length of the bacterium at the **last time step** of its life.
+Note: This value is set for all records associated with the bacterium's lifecycle.
+
+### Prev_ Features*
+Properties of the bacterium from the previous time step:
+   - Prev_Bacteria_Slope
+   - Prev_Time_Step_MajorAxisLength
+   - Prev_Time_Step_Center_X, Prev_Time_Step_Center_Y
+   - Prev_Time_Step_Endpoint1_X, Prev_Time_Step_Endpoint1_Y
+   - Prev_Time_Step_Endpoint2_X, Prev_Time_Step_Endpoint2_Y
+
+**Notes**: 
+   - For daughter bacteria at the moment of division, these parameters correspond to the mother's properties.
+   - For unexpected beginning bacteria or bacteria in the first time step of the dataset, these values are **NaN**.
+
+### Difference_Neighbors
+The number of different neighboring bacteria between:
+   - The target and the source of a continuity link
+   - The daughter and the mother bacterium of a division link
+
+**Note**: This value is set to **0** for unexpected beginning bacteria or bacteria in the first time step of dataset.
+
+### Common_Neighbors
+The number of shared neighboring bacteria between:
+   - The target and the source of a continuity link
+   - The daughter and the mother bacterium of a division link
+
+**Note**: This value is set to **0** for unexpected beginning bacteria or bacteria in the first time step of dataset.
+
+### growthRate
+The growth rate of a bacterium throughout its life cycle.
+
+**Unit**: micrometer per minute
+
+
+### Strain_Rate
+The relative change in the bacterium's major axis length between the previous time step `t−1` and the current time step `t`, normalized by the length at 
+ t−1.
+
+### Strain_Rate_Rolling
+The average strain rate of the bacterium over its life history up to the current time step.
+
+### Cell_Type
+Classified cell type based on fluorescence intensity:
+
+   - Type 3: Fluorescence intensities in at least two channels exceed the threshold.
+   - Specific values (e.g., 2, 3, etc.): if only one channel’s intensity exceeds the threshold.
+   - Type 0: None of the fluorescence intensities exceed the threshold.
+
+### Bac_Source_Neighbors_TrajectoryX
+The average Trajectory_X of the source bacterium's neighbors in links to the next time step.
+
+**Unit**: micrometer
+
+### Bac_Source_Neighbors_TrajectoryY
+The average Trajectory_Y of the source bacterium's neighbors in links to the next time step.
+
+**Unit**: micrometer
+
+### Motion_Alignment_Angle
+The normalized angle (divided by 180°) between The trajectory vector of a link (continuity link or division link) and the average trajectory vector of the source bacterium's neighbors.
