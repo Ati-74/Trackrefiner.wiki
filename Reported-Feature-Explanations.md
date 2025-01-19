@@ -74,26 +74,14 @@ The smallest displacement among the center and endpoints between:
    - Unexpected beginning Bacteria.
    - Bacteria in the first time step of dataset.
 
-
-
-
-
-
-
-
-
-
-
-
-
 ### Bacteria_Slope
 The slope of the line formed by the bacterium's endpoints.
 
 **Note:** For vertical lines, this value is set to NaN.
 
 ### Slope_Bac_Bac
-The orientation angle between:
-   - The Bacteria_Slope of the target bacterium and the source bacterium in a continuity link
+The orientation angle between the <a href='Reported-Feature-Explanations#bacteria_slope'>Bacteria_Slope</a> of:
+   - The target bacterium and the source bacterium in a continuity link
    - The daughter bacterium and the mother bacterium in a division link
 
 **Unit**: degrees
@@ -104,11 +92,16 @@ The orientation angle between:
 
 ### Length_Change_Ratio
 The ratio of the target bacterium's length to the source bacterium's length in a continuity link.
+
 **Note**: The value is set to **NaN** for:
-   - Daughter bacteria at the moment of division.
-   - Unexpected beginning bacteria.
-   - Bacteria in the first time step of datase
-   - Bacteria with a Life_History of 1.
+   - Daughter bacteria at the moment of division
+   - Unexpected beginning bacteria
+   - Bacteria in the first time step of dataset
+   - Bacteria with a Life_History of 1
+
+
+
+
 
 ### Direction_Of_Motion
 The angle of motion is defined by the line connecting the center of a continuity link (target - source) or a division link (daughter - mother).
