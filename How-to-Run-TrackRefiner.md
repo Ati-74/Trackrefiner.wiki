@@ -41,32 +41,34 @@ Time interval between frames, in minutes.
 
 Minimum lifespan of bacteria, in minutes.
 
-#### Growth Rate Method
+#### Growth Rate Method (Optional)
 -   CLI Parameter: -g, --growth_rate_method
 -   GUI Label: Growth Rate Method
 
 **Options:**
 -   Average (default)
+    -   Calculates the average growth rate of a bacterium over its lifecycle based on initial and final logarithm lengths
 -   Linear Regression
+    -   Calculates the growth rate of a bacterium using linear regression on the logarithm of length as a function of time
 
 Method to calculate growth rate
 
 
-#### Pixel Per Micron
+#### Pixel Per Micron (Optional)
 -   CLI Parameter: -p, --pixel_per_micron
 -   GUI Label: Pixel Per Micron
 
 Conversion factor for pixels to micrometers. Default: _0.144_.
 
 
-#### Assign Cell Type
+#### Assign Cell Type (Optional)
 -   CLI Parameter: -a, --assign_cell_type
 -   GUI Label: Assign Cell Type
 
 Enables or disables cell type assignment. Default: _Enabled_ (checked).
 
 
-#### Classifier
+#### Classifier (Optional)
 -   CLI Parameter: -c, --classifier
 -   GUI Label: Classifier
 
@@ -78,14 +80,14 @@ Enables or disables cell type assignment. Default: _Enabled_ (checked).
 Classifier for track refining
 
 
-#### Number of CPUs
+#### Number of CPUs (Optional)
 -   CLI Parameter: -z, --num_cpus
 -   GUI Label: Number of CPUs
 
 Number of CPUs for parallel processing. Default: _-1_ (all available CPUs).
 
 
-#### Boundary Limits
+#### Boundary Limits (Optional)
 -   CLI Parameter: -b, --boundary_limits
 -   GUI Label: Boundary Limits
 
@@ -94,7 +96,7 @@ Define image boundaries to exclude objects outside the specified range. Format: 
 **Example**: 0, 112, 52, 323 excludes objects outside X: 0–112 and Y: 52–323.
 
 
-#### Dynamic Boundaries
+#### Dynamic Boundaries (Optional)
 -   CLI Parameter: -dy, --dynamic_boundaries
 -   GUI Label: Dynamic Boundaries
 
@@ -106,21 +108,21 @@ Specify a CSV file defining time-dependent boundary limits. Columns include:
 -   Upper Y Limit
 
 
-#### Disable Tracking Correction
+#### Disable Tracking Correction (Optional)
 -   CLI Parameter: -dc, --disable_tracking_correction
 -   GUI Label: Disable Tracking Correction
 
 Disables tracking correction on CellProfiler outputs and focuses only on calculating bacterial features. Default: _Disabled_ (unchecked).
 
 
-#### Verbose Output
+#### Verbose Output (Optional)
 -   CLI Parameter: -v, --verbose
 -   GUI Label: Verbose Output
 
 Enables detailed messages and warnings. Default: _Disabled_ (unchecked).
 
 
-#### Output Folder
+#### Output Folder (Optional)
 -   CLI Parameter: -o, --output
 -   GUI Label: Output Folder
 
