@@ -5,7 +5,7 @@ The differences in the x-coordinate and y-coordinate between:
 
 <b>Unit</b>: micrometer
 
-<b>Note</b>: For unexpected beginning bacteria or those in the first time step of the dataset, this value is set to NaN.
+<b>Note</b>: For unexpected beginning bacteria or those in the first time step of the dataset, this value is set to **NaN**.
 
 ### Endpoint1_X, Endpoint1_Y, Endpoint2_X, Endpoint2_Y
 Coordinates representing the two endpoints of a bacterium.
@@ -22,26 +22,26 @@ The ID of the mother bacterium.
 
 ### Divide_Flag
 Indicates whether a bacterium has undergone cell division:
-   - True: Division occurred. This value is set for all records associated with the bacterium's lifecycle.
-   - False: Division did not occur.
+   - **True**: Division occurred. This value is set for all records associated with the bacterium's lifecycle.
+   - **False**: Division did not occur.
 
 ### Division_Time
 The time step at which the bacterium divides, corresponding to the first frame of its daughters' lifecycle.
    - **0**: If no division occurs.
 
-**Note**: This value is assigned to all records of the mother bacterium.
+**Note**: This value is set for all records associated with the mothers's lifecycle.
 
 ### Daughter_Mother_Length_Change_Ratio
 The ratio of the length of a daughter bacterium to its mother during a division.
-   - Assigned to the daughter in the record for the **first time step** of its lifecycle.
+   - This value is only set in the record corresponding to the **first time step** of the daughter bacterium's life history.
 
 ### Daughter_Length_To_Mother
 The ratio of the total length of all daughters to the length of the mother bacterium.
-   - Assigned to the mother in the record for the **last time step** of its lifecycle.
+   - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 **Max_Daughter_Length_To_Mother**
 The ratio of the maximum length of the daughters to the length of the mother bacterium.
-   - Assigned to the mother in the record for the **last time step** of its lifecycle.
+   - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 **Avg_Daughters_Trajectory_X**
 The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_X</a> of the daughter bacteria in a division.
