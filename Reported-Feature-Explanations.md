@@ -135,7 +135,8 @@ The length of the bacterium at the **first time step** of its life.
 
 ### targetVol
 The length of the bacterium at the **last time step** of its life.
-Note: This value is set for all records associated with the bacterium's lifecycle.
+
+**Note**: This value is set for all records associated with the bacterium's lifecycle.
 
 ### Prev_ Features*
 Properties of the bacterium from the previous time step:
@@ -167,6 +168,15 @@ The growth rate of a bacterium throughout its life cycle.
 
 **Unit**: micrometer per minute
 
+**Note**: This value is set for all records associated with the bacterium's lifecycle.
+
+
+### velocity
+The Velocity of a bacterium throughout its life cycle.
+
+**Unit**: micrometer per minute
+
+**Note**: This value is set for all records associated with the bacterium's lifecycle.
 
 ### strainRate
 The relative change in the bacterium's major axis length between the previous time step `t−1` and the current time step `t`, normalized by the length at 
