@@ -193,12 +193,12 @@ Classified cell type based on fluorescence intensity:
    - Type 0: None of the fluorescence intensities exceed the threshold.
 
 ### Bac_Source_Neighbors_TrajectoryX
-The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_X</a> of the source bacterium's neighbors in links to the next time step.
+The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryX</a> of the source bacterium's neighbors in links to the next time step.
 
 **Unit**: micrometer
 
 ### Bac_Source_Neighbors_TrajectoryY
-The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_Y</a> of the source bacterium's neighbors in links to the next time step.
+The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryY</a> of the source bacterium's neighbors in links to the next time step.
 
 **Unit**: micrometer
 
