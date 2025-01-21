@@ -1,4 +1,4 @@
-### Trajectory_X, Trajectory_Y
+### TrajectoryX, TrajectoryY
 The differences in the x-coordinate and y-coordinate between:
    - The target bacterium and source bacterium of a continuity link.
    - The daughter and mother bacterium of a division link.
@@ -44,11 +44,11 @@ The ratio of the maximum length of the daughters to the length of the mother bac
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 ### Avg_Daughters_Trajectory_X
-The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_X</a> of the daughter bacteria in a division.
+The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryX</a> of the daughter bacteria in a division.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 ### Avg_Daughters_Trajectory_Y
-The average <a href='Reported-Feature-Explanations#trajectory_x-trajectory_y'>Trajectory_Y</a> of the daughter bacteria in a division.
+The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryY</a> of the daughter bacteria in a division.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
 ### Unexpected_End
