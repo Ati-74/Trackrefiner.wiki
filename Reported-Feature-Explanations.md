@@ -25,7 +25,7 @@ Indicates whether a bacterium has undergone cell division:
    - **True**: Division occurred. This value is set for all records associated with the bacterium's lifecycle.
    - **False**: Division did not occur.
 
-### Division_Time
+### division_time
 The time step at which the bacterium divides, corresponding to the first frame of its daughters' lifecycle.
    - **0**: If no division occurs.
 
