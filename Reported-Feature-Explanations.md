@@ -229,7 +229,7 @@ The velocity of a bacterium compared to the previous time step in its life histo
 **Unit:** micrometer per minute
 
 ### AverageInstantaneousVelocity
-The average InstantaneousVelocity of a bacterium calculated over its entire life history.
+The average <a href='Reported-Feature-Explanations#instantaneousvelocity'>InstantaneousVelocity</a> of a bacterium calculated over its entire life history.
 
 **Note**: For bacteria with a life history of one, the value is NaN.
 
