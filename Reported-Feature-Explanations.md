@@ -31,39 +31,39 @@ The time step at which the bacterium divides, corresponding to the first frame o
 
 **Note**: This value is set for all records associated with the mothers's lifecycle.
 
-### Daughter_Mother_Length_Change_Ratio
+### daughter_mother_LengthChangeRatio
 The ratio of the length of a daughter bacterium to its mother during a division.
    - This value is only set in the record corresponding to the **first time step** of the daughter bacterium's life history.
 
-### Daughter_Length_To_Mother
+### daughter_length_to_mother
 The ratio of the total length of all daughters to the length of the mother bacterium.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
-### Max_Daughter_Length_To_Mother
+### max_daughter_len_to_mother
 The ratio of the maximum length of the daughters to the length of the mother bacterium.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
-### Avg_Daughters_Trajectory_X
+### avg_daughters_TrajectoryX
 The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryX</a> of the daughter bacteria in a division.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
-### Avg_Daughters_Trajectory_Y
+### avg_daughters_TrajectoryY
 The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryY</a> of the daughter bacteria in a division.
    - This value is only set in the record corresponding to the **last time step** of the mother bacterium's life history.
 
-### Unexpected_End
+### unexpected_end
 True if the bacterium's lifecycle ends before the dataset's last frame and it does not divide.
    - This value is only set in the record corresponding to the **last time step** of the bacterium's life history.
 
-### Unexpected_Beginning
+### unexpected_beginning
 True if the bacterium does not have a source from the previous time step and appears after the first time step.
    - This value is only set in the record corresponding to the **first time step** of the bacterium's life history.
 
-### Life_History
+### LifeHistory
 The total number of time steps a bacterium has been alive.
    - Assigned to all records related to the bacterium's lifecycle.
 
-### Bacteria_Movement
+### bacteria_movement
 The smallest displacement among the center and endpoints between:
    - The source bacterium and the target bacterium of a continuity link.
 
@@ -74,12 +74,12 @@ The smallest displacement among the center and endpoints between:
    - Unexpected beginning Bacteria.
    - Bacteria in the first time step of dataset.
 
-### Bacteria_Slope
+### bacteria_slope
 The slope of the line formed by the bacterium's endpoints.
 
 **Note:** For vertical lines, this value is set to NaN.
 
-### Slope_Bac_Bac
+### slope_bac_bac
 The orientation angle between the <a href='Reported-Feature-Explanations#bacteria_slope'>Bacteria_Slope</a> of:
    - The target bacterium and the source bacterium in a continuity link
    - The daughter bacterium and the mother bacterium in a division link
@@ -90,7 +90,7 @@ The orientation angle between the <a href='Reported-Feature-Explanations#bacteri
    - For bacteria in the **first time step of the dataset** or **unexpected beginnings**, this value is **NaN**.
    - For bacteria where the Bacteria_Slope is **0**, the value is **90°**.
 
-### Length_Change_Ratio
+### LengthChangeRatio
 The ratio of the target bacterium's length to the source bacterium's length in a continuity link.
 
 **Note**: The value is set to **NaN** for:
@@ -99,29 +99,25 @@ The ratio of the target bacterium's length to the source bacterium's length in a
    - Bacteria in the first time step of dataset
    - Bacteria with a Life_History of 1
 
-
-
-
-
-### Direction_Of_Motion
+### direction_of_motion
 The angle of motion is defined by the line connecting the center of the target-source in a continuity link or the daughter-mother in a division link.
 
 **Unit**: radians
 
 **Note**: The value is set to **NaN** for **unexpected beginning bacteria** or bacteria in the **first time step** of dataset.
 
-### Average_Length_Change_Ratio
+### AverageLengthChangeRatio
 The average Length_Change_Ratio of a bacterium over its life.
 
 **Note**: For bacteria with a Life_History of **1**, this value is set to **NaN**.
 
-### Cell_Age
+### cellAge
 The age of a bacterium since its birth, measured in time steps.
 
-### Radius
+### radius
 Half the minor axis length of the bacterium.
 
-### Time
+### time
 Represents the time step multiplied by the interval time, indicating the corresponding real time.
 
 ### dir
@@ -140,31 +136,31 @@ The length of the bacterium at the **last time step** of its life.
 
 ### Prev_ Features*
 Properties of the bacterium from the previous time step:
-   - Prev_Bacteria_Slope
-   - Prev_Time_Step_MajorAxisLength (major axis length)
-   - Prev_Time_Step_Center_X, Prev_Time_Step_Center_Y (center coordinate)
-   - Prev_Time_Step_Endpoint1_X, Prev_Time_Step_Endpoint1_Y, Prev_Time_Step_Endpoint2_X, Prev_Time_Step_Endpoint2_Y (endpoints)
+   - prev_bacteria_slope
+   - prev_time_step_MajorAxisLength (major axis length)
+   - prev_time_step_center_x, prev_time_step_center_y (center coordinate)
+   - prev_time_step_endpoint1_X, prev_time_step_endpoint1_Y, prev_time_step_endpoint2_X, prev_time_step_endpoint2_Y (endpoints)
 
 **Notes**: 
    - For daughter bacteria at the moment of division, these parameters correspond to the mother's properties.
    - For unexpected beginning bacteria or bacteria in the first time step of the dataset, these values are **NaN**.
 
-### Difference_Neighbors
+### difference_neighbors
 The number of different neighboring bacteria between:
    - The target and the source of a continuity link
    - The daughter and the mother bacterium of a division link
 
 **Note**: This value is set to **0** for unexpected beginning bacteria or bacteria in the first time step of dataset.
 
-### Common_Neighbors
+### common_neighbors
 The number of shared neighboring bacteria between:
    - The target and the source of a continuity link
    - The daughter and the mother bacterium of a division link
 
 **Note**: This value is set to **0** for unexpected beginning bacteria or bacteria in the first time step of dataset.
 
-### growthRate
-The growth rate of a bacterium throughout its life cycle.
+### elongationRate
+The elongation rate of a bacterium throughout its life cycle.
 
 **Unit**: micrometer per minute
 
