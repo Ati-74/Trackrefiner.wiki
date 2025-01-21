@@ -200,3 +200,37 @@ The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>Traj
 
 ### MotionAlignmentAngle
 The normalized angle (divided by 180°) between The trajectory vector of a link (continuity link or division link) and the average trajectory vector of the source bacterium's neighbors.
+
+**AverageLength**
+The average length of a bacterium measured throughout its life history.
+
+**Note**: This value is set for all records associated with the bacterium's lifecycle.
+
+**Unit**: micrometer
+
+### NumberOfDivisionFamily
+The total number of divisions occurring within the family tree of a bacterium.
+
+**Note**: This value is set for all records associated with the family tree.
+
+### InstantaneousElongationRate
+The elongation rate of a bacterium compared to the previous time step in its life history. 
+
+**Note**: For the first time step of the bacterium's life history, this value is NaN.
+
+**Unit:** micrometer per minute
+
+### InstantaneousVelocity 
+
+The velocity of a bacterium compared to the previous time step in its life history.
+
+**Note**: For the first time step of the bacterium's life history, this value is NaN.
+
+**Unit:** micrometer per minute
+
+### AverageInstantaneousVelocity
+The average InstantaneousVelocity of a bacterium calculated over its entire life history.
+
+**Note**: For bacteria with a life history of one, the value is NaN.
+
+**Unit:** micrometer per minute
