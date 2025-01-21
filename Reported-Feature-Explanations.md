@@ -188,15 +188,15 @@ Classified cell type based on fluorescence intensity:
    - Specific values (e.g., 2, 3, etc.): Assigned if the fluorescence intensity in only one channel exceeds the threshold..
    - Type 0: None of the fluorescence intensities exceed the threshold.
 
-### Bac_Source_Neighbors_TrajectoryX
+### bac_source_neighbors_TrajectoryX
 The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryX</a> of the source bacterium's neighbors in links to the next time step.
 
 **Unit**: micrometer
 
-### Bac_Source_Neighbors_TrajectoryY
+### bac_source_neighbors_TrajectoryY
 The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>TrajectoryY</a> of the source bacterium's neighbors in links to the next time step.
 
 **Unit**: micrometer
 
-### Motion_Alignment_Angle
+### MotionAlignmentAngle
 The normalized angle (divided by 180°) between The trajectory vector of a link (continuity link or division link) and the average trajectory vector of the source bacterium's neighbors.
