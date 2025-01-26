@@ -36,3 +36,25 @@ The results of preprocessing on K12 data are available for download from the fol
 
 [modified_images_K12.zip](https://github.com/user-attachments/files/18551075/modified_images_K12.zip)
 
+
+## 2. Segmentation, Measuring Phenotypes, and Tracking
+Once your images have been preprocessed, the next step is segmentation. Segmentation involves dividing the image into distinct regions, allowing us to identify and isolate objects for further analysis. It is a necessary step for quantifying the characteristics of objects and enabling their tracking over time.
+
+Various softwares/tools, such as <a href='https://www.ilastik.org/'>ilastik</a>, <a href='https://github.com/kevinjohncutler/omnipose'>Omnipose</a>, and others, can be used for segmentation. The results can then be introduced into <a href='https://cellprofiler.org/'>CellProfiler</a> to measure phenotypes and track objects over time.
+
+It is important to note that **TrackRefiner relies on CellProfiler outputs**. Therefore, while segmentation can be performed using the tool of your choice, phenotype measurement and tracking must be conducted using CellProfiler.
+
+In our previous study, <a href='https://journals.asm.org/doi/10.1128/spectrum.00032-24'>"A benchmarked comparison of software packages for time-lapse image processing of monolayer bacterial population dynamics"</a> we demonstrated that integrating CellProfiler with Omnipose is an effective solution for most types of bacteria. To leverage this integration, you can add the _omnipose plugin_ to CellProfiler and perform segmentation, phenotype measurement, and tracking directly within its interface.
+
+On the following page, you can see how to install CellProfiler and add the Omnipose plugin into it, along with our suggested pipeline for analyzing bacterial data:
+
+<a href='https://github.com/Ati-74/Image-processing-pipelines/tree/main/CellProfiler_Omnipose%20Pipelines'>Installation Guide for CellProfiler and Plugins</a>
+
+### Required Outputs from CellProfiler
+The CellProfiler pipeline you use should export the following files and directories:
+- Segmentation files for each frame in `.npy` format, where object pixels are unified in a specific color.
+- A CSV file containing measured bacterial features (e.g., length, orientation) and tracking information.
+- A CSV file containing bacterial neighbor information.
+
+You can download the results of segmentation, phenotype measurement, and tracking for the K12 dataset from the following link:
+
