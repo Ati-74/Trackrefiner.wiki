@@ -53,9 +53,16 @@ On the following page, you can see how to install CellProfiler and add the Omnip
 ### Required Outputs from CellProfiler
 The CellProfiler pipeline you use should export the following files and directories:
 - Segmentation files for each frame in `.npy` format, where object pixels are unified in a specific color.
+  - Segmentation files are exported by converting objects into images with the **color map set to "Color"** using the **ConvertObjectsToImage** module and saved in `.npy` format using the **SaveImages** module.
 - A CSV file containing measured bacterial features (e.g., length, orientation) and tracking information.
+  - Shape-based features are extracted Using the **MeasureObjectSizeShape** module, and Tracking is performed using the **TrackObjects** module.
 - A CSV file containing bacterial neighbor information.
+  - Neighbors for each bacterium are identified using the **MeasureObjectsNeighbors** module.
 
 You can download the results of segmentation, phenotype measurement, and tracking for the K12 dataset from the following link:
 
 [Cellprofiler_Omnipose_output_K12.zip](https://github.com/user-attachments/files/18551527/Cellprofiler_Omnipose_output_K12.zip)
+
+- Segmentation files are stored in the **objects** folder.
+- **FilterObjects.csv** contains measured bacterial features and tracking information.
+- **Object relationships.csv** contains bacterial neighbor information.
