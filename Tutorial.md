@@ -1,6 +1,7 @@
 In this tutorial, we explain how to preprocess raw images to enhance their quality, which directly improves the accuracy of segmentation and tracking. We provide instructions on running CellProfiler, using TrackRefiner on the results from CellProfiler, and interpreting the output of TrackRefiner. 
 
 The dataset used in this tutorial, available for download from the provided link, is based on the ‘agar’ scenario with a 3-minute interval time and a 10-minute doubling time.
+
 [raw_images_K12.zip](https://github.com/user-attachments/files/18551009/raw_images_K12.zip)
 
 
