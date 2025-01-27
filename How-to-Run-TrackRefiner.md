@@ -151,5 +151,5 @@ Enables detailed messages and warnings. Default: _Disabled_ (unchecked).
 -   CLI Parameter: -y, --save_npy
 -   GUI Label: Save in .npy format
 
-This option is useful for facilitating further analysis, as described in our study, <a href=''>"A Pipeline for Calibrating Agent-Based Models of Microbial Populations: From Image Collection to Model Parameterization" where input data for the scripts used in this paper or some packages must be provided in `.npy` format.
+This option is useful for facilitating further analysis, as described in our study, <a href='https://www.sciencedirect.com/science/article/pii/S2405896324017476'>"A Pipeline for Calibrating Agent-Based Models of Microbial Populations: From Image Collection to Model Parameterization"</a> where input data for the scripts used in this paper or some packages must be provided in `.npy` format.
 
