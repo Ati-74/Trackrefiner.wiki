@@ -205,3 +205,62 @@ File Examples:
 
 <img src="https://github.com/user-attachments/assets/b87c97ad-455a-41f0-9020-652b921eecc6" alt="division_vs_continuity_LogisticRegression_highly_likely_continuity_links_distribution" width="70%">
 <br/><br/>
+
+### pickle_files
+
+The pickle_files directory is created by Trackrefiner if you enable the option to save results in `.pickle` format. This happens when you pass the `-k` or `--save_pickle` argument to the <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py'>Trackrefiner CLI version</a> or select the `Save in .pickle format` option in the <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py'>GUI</a>.
+
+Example: [pickle_files.zip](https://github.com/user-attachments/files/18565780/pickle_files.zip)
+
+
+How to read this file:
+
+The following script demonstrates how to read a `.pickle` file and access various measures and features of bacteria.
+
+```python
+import pickle
+
+if __name__ == '__main__':
+
+    pickle_file_path = 'Trackrefiner.step-000070.pickle'
+
+    # Load the data from the specified pickle file
+    pickle_data = pickle.load(open(pickle_file_path, 'rb'))
+
+    # Access the dictionary keys in the loaded data.
+    dictionary_keys = pickle_data.keys()
+    # ['stepNum', 'lineage', 'cellStates']
+    print(dictionary_keys)
+
+    # Extract the time step from the dictionary.
+    timestep = pickle_data['stepNum']
+    print('time step: ' + str(timestep))
+
+    # Extract the lineage information from the dictionary.
+    lineage = pickle_data['lineage']
+    # Lineage contains a mapping of cell IDs to their parent IDs {id: parent_id}.
+    print('lineage: ' + str(lineage))
+
+    cs = pickle_data['cellStates']
+
+    # indices of all bacteria
+    print(cs.keys())
+
+    # Retrieve the information of a specific bacterium with index 197.
+    bacterium = cs[197]
+
+    # Attributes of the bacterium object:
+    # 'id', 'label', 'cellType', 'divideFlag', 'cellAge', 'growthRate', 'LifeHistory',
+    # 'startVol', 'targetVol', 'pos', 'time', 'radius', 'length', 'dir', 'ends', 'strainRate', 'strainRate_rolling'
+
+    # Access and store specific attributes of the bacterium.
+    bacterium_id = bacterium.id  # ID of the bacterium.
+    bacterium_growth_rate = bacterium.growthRate  # Growth rate (Elongation rate) of the bacterium.
+    bacterium_life_history = bacterium.LifeHistory  # Life history of the bacterium.
+    bacterium_strainRate_rolling = bacterium.strainRate_rolling  # Rolling strain rate of the bacterium.
+
+    print('bacteria id: ' + str(bacterium_id))
+    print('Growth rate: ' + str(bacterium_growth_rate))
+    print('Life History: ' + str(bacterium_life_history))
+    print('strainRate_rolling: ' + str(bacterium_strainRate_rolling))
+```
