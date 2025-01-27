@@ -234,3 +234,17 @@ The average <a href='Reported-Feature-Explanations#instantaneousvelocity'>Instan
 **Note**: For bacteria with a life history of one, the value is NaN.
 
 **Unit:** micrometer per minute
+
+
+### Converted Units:
+The units of the following columns have been converted from pixels to micrometers using the <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#pixel-per-micron-optional'>conversion factor</a> provided by the user as input to TrackRefiner:
+- AreaShape_Center_X, AreaShape_Center_Y, Location_Center_X, Location_Center_Y (center coordinates of bacteria)
+- AreaShape_MajorAxisLength
+- AreaShape_MinorAxisLength
+
+
+Additionally, the **AreaShape_Orientation** column has been converted from degrees to radians using the following formula:
+
+$$
+\text{Orientation (radian)} = -\frac{(\text{Orientation (degrees)} + 90) \cdot \pi}{180}
+$$
