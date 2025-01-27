@@ -88,7 +88,7 @@ The location where TrackRefiner output files were saved.
 
 6. Execution Time:
 
-The total duration of the process in the format day:hours:minutes:seconds.
+The total duration of the process in the format _day:hours:minutes:seconds_.
 
 7. Resource Usage Summary:
 
@@ -97,4 +97,42 @@ Maximum and average CPU and memory usage during the execution of TrackRefiner.
 Example: [log.txt](https://github.com/user-attachments/files/18562167/log.txt)
 
 ### plots
-In the plot folder, the following visualizations have been generated:
+In the `plot` folder, the following visualizations have been generated:
+
+- distribution of bacteria lengths across the dataset (Filename: `AreaShape_MajorAxisLength.jpg`)
+
+<img src="https://github.com/user-attachments/assets/c8c39a2b-dd49-47bd-978e-57d267341c19" alt="AreaShape_MajorAxisLength" width="60%">
+<br/><br/>
+
+- distribution of the average length of bacteria throughout their life histories. (Filename: `AverageLength.jpg`)
+
+<img src="https://github.com/user-attachments/assets/beef06b0-cb01-42fb-9900-9f609e9265e5" alt="AverageLength" width="60%">
+<br/><br/>
+
+- distribution of the elongation rate of bacteria throughout their life histories. (Filename: `elongationRate.jpg`)
+
+<img src="https://github.com/user-attachments/assets/9240091f-7282-4ad5-b109-94532336131e" alt="elongationRate" width="60%">
+<br/><br/>
+
+
+- distribution of the velocity of bacteria throughout their life histories. (Filename: `velocity.jpg`)
+
+<img src="https://github.com/user-attachments/assets/17c0d582-0d3e-4957-990e-f04e5f49f16d" alt="velocity" width="60%">
+<br/><br/>
+
+
+- distribution of bacteria length at the first time step of their life histories. (Filename: `startVol.jpg`)
+
+<img src="https://github.com/user-attachments/assets/602177d3-7e31-4709-9a8d-1c3e80460c1a" alt="startVol" width="60%">
+<br/><br/>
+
+
+- distribution of bacteria length at the last time step of their life histories. (Filename: `targetVol.jpg`)
+
+<img src="https://github.com/user-attachments/assets/77d2f9fe-2349-40a4-9707-eda04d92b59b" alt="targetVol" width="60%">
+<br/><br/>
+
+- distribution of cell cycle duration (life spans) of bacteria. (Filename: `LifeHistory.jpg`)
+
+<img src="https://github.com/user-attachments/assets/f38b07a8-3770-4537-a77e-6d104eadfc6a" alt="LifeHistory" width="60%">
+<br/><br/>
