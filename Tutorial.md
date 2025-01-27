@@ -76,6 +76,10 @@ Before running TrackRefiner, it is important to account for aspects that may inf
 - **High Interval Time**: When the interval time between frames is too high, bacterial divisions may be missed. Additionally, this can cause the tracking to skip over the mother, jumping directly from a bacterial ancestor to its descendants, which reduces the accuracy of TrackRefiner's output.
 
 ### How to Run TrackRefiner
+Installation Instructions for TrackRefiner
+
+To install TrackRefiner, please follow the instructions on the [Installation-Guide](https://github.com/Ati-74/Trackrefiner/wiki/Installation-Guide).
+
 TrackRefiner can be run in two ways:
 - Command-Line Interface (CLI) [trackrefinerCLI.py](https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py)
 - Graphical User Interface (GUI) [trackrefinerGUI.py](https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py)
