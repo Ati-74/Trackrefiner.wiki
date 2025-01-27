@@ -53,17 +53,17 @@ Time interval between frames, in minutes.
 
 Minimum lifespan of bacteria, in minutes.
 
-#### Growth Rate Method (Optional)
--   CLI Parameter: -g, --growth_rate_method
--   GUI Label: Growth Rate Method
+#### Elongation Rate Method (Optional)
+-   CLI Parameter: -e, --elongation_rate_method
+-   GUI Label: Elongation Rate Method
 
 **Options:**
 -   Average (default)
-    -   Calculates the average growth rate of a bacterium over its lifecycle based on initial and final logarithm lengths
+    -   Calculates the average elongation rate of a bacterium over its lifecycle based on initial and final logarithm lengths
 -   Linear Regression
-    -   Calculates the growth rate of a bacterium using linear regression on the logarithm of length as a function of time
+    -   Calculates the elongation rate of a bacterium using linear regression on the logarithm of length as a function of time
 
-Method to calculate growth rate
+Method to calculate elongation rate
 
 
 #### Pixel Per Micron (Optional)
@@ -131,13 +131,6 @@ Example:
 Disables tracking correction on CellProfiler outputs and focuses only on calculating bacterial features. Default: _Disabled_ (unchecked).
 
 
-#### Verbose Output (Optional)
--   CLI Parameter: -v, --verbose
--   GUI Label: Verbose Output
-
-Enables detailed messages and warnings. Default: _Disabled_ (unchecked).
-
-
 #### Output Folder (Optional)
 -   CLI Parameter: -o, --output
 -   GUI Label: Output Folder
@@ -145,3 +138,18 @@ Enables detailed messages and warnings. Default: _Disabled_ (unchecked).
 Folder to save results. 
 
 **Default**: Same folder as the CellProfiler output file.
+
+
+#### Verbose Output (Optional)
+-   CLI Parameter: -v, --verbose
+-   GUI Label: Verbose Output
+
+Enables detailed messages and warnings. Default: _Disabled_ (unchecked).
+
+
+#### Save results in .npy format (Optional)
+-   CLI Parameter: -y, --save_npy
+-   GUI Label: Save in .npy format
+
+This option is useful for facilitating further analysis, as described in our study, <a href=''>"A Pipeline for Calibrating Agent-Based Models of Microbial Populations: From Image Collection to Model Parameterization" where input data for the scripts used in this paper or some packages must be provided in `.npy` format.
+
