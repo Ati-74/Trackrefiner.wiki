@@ -2,6 +2,11 @@
 
 TrackRefiner can be executed in two different ways:
 -   **Command-Line Interface (CLI)**: Navigate to the `script` directory and run the script named <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py'>trackrefinerCLI.py</a>
+
+You can see the input parameters of Trackrefiner by using the following command:
+```
+python trackrefinerCLI.py -h
+```
 -   **Graphical User Interface (GUI)**: Navigate to the `script` directory and run the script named <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py'>trackrefinerGUI.py</a>
 
 
