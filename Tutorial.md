@@ -66,3 +66,34 @@ You can download the results of segmentation, phenotype measurement, and trackin
 - Segmentation files are stored in the **objects** folder.
 - **FilterObjects.csv** contains measured bacterial features and tracking information.
 - **Object relationships.csv** contains bacterial neighbor information.
+
+
+## Running TrackRefiner on the Results of CellProfiler
+### Considerations Impacting TrackRefiner Results
+Before running TrackRefiner, it is important to account for aspects that may influence its performance:
+
+- **Noise or Incorrect Segmentations**: If your dataset contains a significant amount of noise or segmentation errors, it can negatively affect TrackRefiner's ability to refine the tracking of bacteria accurately.
+- **High Interval Time**: When the interval time between frames is too high, bacterial divisions may be missed. Additionally, this can cause the tracking to skip over the mother, jumping directly from a bacterial ancestor to its descendants, which reduces the accuracy of TrackRefiner's output.
+
+### How to Run TrackRefiner
+TrackRefiner can be run in two ways:
+- Command-Line Interface (CLI) [trackrefinerCLI.py](https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py)
+- Graphical User Interface (GUI) [trackrefinerGUI.py](https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py)
+
+For detailed information about TrackRefiner's input parameters, please refer to the <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#required-and-optional-parameters'>Required and Optional Parameters</a>.
+
+To process the K12 dataset using the CLI version of TrackRefiner, the following command has been used:
+```
+python trackrefinerCLI.py -i Cellprofiler_Omnipose_output_K12/FilterObjects.csv \
+                          -s Cellprofiler_Omnipose_output_K12/objects/ \
+                          -n Cellprofiler_Omnipose_output_K12/Object relationships.csv -t 3 -d 20
+```
+
+Alternatively, to use the GUI, TrackRefiner can be run on the K12 dataset by configuring the parameters as shown in the following image:
+
+<img src="https://github.com/user-attachments/assets/6bfc04d2-2537-4e42-8c41-1ab126d2ff23" alt="image" width="40%"/>
+
+<br/><br/>
+The results of TrackRefiner on the K12 dataset can be downloaded from the following link:
+
+[Trackrefiner_K12.zip](https://github.com/user-attachments/files/18552373/Trackrefiner_K12.zip)
