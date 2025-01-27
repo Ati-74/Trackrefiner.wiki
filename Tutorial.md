@@ -94,6 +94,9 @@ Alternatively, to use the GUI, TrackRefiner can be run on the K12 dataset by con
 <img src="https://github.com/user-attachments/assets/6bfc04d2-2537-4e42-8c41-1ab126d2ff23" alt="image" width="40%"/>
 
 <br/><br/>
-The results of TrackRefiner on the K12 dataset can be downloaded from the following link:
+The results of TrackRefiner on the K12 dataset can be downloaded from [Trackrefiner_K12.zip](https://github.com/user-attachments/files/18552373/Trackrefiner_K12.zip).
 
-[Trackrefiner_K12.zip](https://github.com/user-attachments/files/18552373/Trackrefiner_K12.zip)
+
+**Note 1: Handling Dynamic ROI in Images**
+
+When the region of interest (ROI) in your images changes over time due to frame movement, objects outside the dynamic ROI may still appear in the results. Since the ROI is dynamic, excluding these objects during preprocessing through cropping might not be feasible. To address this issue, you can define either a static ROI for all images or a dynamic ROI for each image using the <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#boundary-limits-optional'>Boundary Limits</a> and <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#dynamic-boundaries-optional'>Dynamic Boundaries</a> parameters of TrackRefiner.
