@@ -181,7 +181,7 @@ The relative change in the bacterium's major axis length between the previous ti
 ### strainRate_rolling
 The average strain rate of the bacterium over its life history up to the current time step.
 
-### Cell_Type
+### cellType
 Classified cell type based on fluorescence intensity:
 
    - Type 3: Fluorescence intensities in at least two channels exceed the threshold.
