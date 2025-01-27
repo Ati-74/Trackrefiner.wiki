@@ -12,10 +12,10 @@ Coordinates representing the two endpoints of a bacterium.
 
 **Unit**: micrometer
 
-### ID
+### id
 A unique numerical identifier assigned to each bacterium for tracking throughout its lifecycle.
 
-### Parent_ID
+### parent_id
 The ID of the mother bacterium.
 
 **Note**: For bacteria existing in the first time step or with unexpected beginnings, this value is set to **0**.
