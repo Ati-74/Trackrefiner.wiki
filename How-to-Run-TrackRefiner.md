@@ -14,6 +14,10 @@ Below are the parameters used in both the CLI and GUI, along with their correspo
 
 Path to the CellProfiler generated CSV file containing measured bacterial features (e.g., length, orientation) and tracking information.
 
+Example: 
+[FilterObjects.csv](https://github.com/user-attachments/files/18557447/FilterObjects.csv)
+
+
 
 #### Segmentation Results Folder
 -   CLI Parameter: -s, --segmentation_results
@@ -21,11 +25,19 @@ Path to the CellProfiler generated CSV file containing measured bacterial featur
 
 Path to a folder containing `.npy` files generated from segmentation by CellProfiler.
 
+Example: 
+[objects.zip](https://github.com/user-attachments/files/18557462/objects.zip)
+
+
 #### Neighbor CSV File
 -   CLI Parameter: -n, --neighbor_csv
 -   GUI Label: Neighbor CSV File
 
 Path to the CSV file containing bacterial neighbor information.
+
+Example: 
+[Object relationships.csv](https://github.com/user-attachments/files/18557464/Object.relationships.csv)
+
 
 
 #### Interval Time (minutes)
@@ -93,7 +105,7 @@ Number of CPUs for parallel processing. Default: _-1_ (all available CPUs).
 
 Define image boundaries to exclude objects outside the specified range. Format: `Lower X, Upper X, Lower Y, Upper Y`.
 
-**Example**: 0, 112, 52, 323 excludes objects outside X: 0–112 and Y: 52–323.
+**Example**: `0,112,52,323` excludes objects outside X: 0–112 and Y: 52–323.
 
 
 #### Dynamic Boundaries (Optional)
@@ -106,6 +118,10 @@ Specify a CSV file defining time-dependent boundary limits. Columns include:
 -   Upper X Limit
 -   Lower Y Limit
 -   Upper Y Limit
+
+Example: 
+[dynamic_boundaries.csv](https://github.com/user-attachments/files/18557487/dynamic_boundaries.csv)
+
 
 
 #### Disable Tracking Correction (Optional)
