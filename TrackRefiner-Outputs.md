@@ -177,3 +177,31 @@ File Examples:
 `division_vs_continuity.LogisticRegression.performance.csv` 
 [division_vs_continuity.LogisticRegression.performance.csv](https://github.com/user-attachments/files/18564024/division_vs_continuity.LogisticRegression.performance.csv)
 
+
+- Probability Distribution of Highly Likely Correct Links ({Model_Type}.{Classifier}_highly_likely_correct_links_distribution.jpg)
+
+These files contain probability distributions of highly likely correct links for different training and evaluation scenarios, including:
+
+Training on all available data.
+
+Training on a train split (80% of the data).
+
+Evaluation on a test split (20% of the data), based on the model trained using the train split.
+
+File Examples:
+`continuity_LogisticRegression_highly_likely_correct_links_distribution.jpg`
+
+<img src="https://github.com/user-attachments/assets/11983747-1a8e-41c4-a3a5-487da2b424bd" alt="continuity_LogisticRegression_highly_likely_correct_links_distribution" width="70%">
+<br/><br/>
+
+
+`division_LogisticRegression_highly_likely_correct_links_distribution.jpg`
+
+<img src="https://github.com/user-attachments/assets/baa2dc31-09bf-45af-8266-a243eaf19b3d" alt="division_LogisticRegression_highly_likely_correct_links_distribution" width="70%">
+<br/><br/>
+
+
+`division_vs_continuity_LogisticRegression_highly_likely_continuity_links_distribution.jpg`
+
+<img src="https://github.com/user-attachments/assets/b87c97ad-455a-41f0-9020-652b921eecc6" alt="division_vs_continuity_LogisticRegression_highly_likely_continuity_links_distribution" width="70%">
+<br/><br/>
