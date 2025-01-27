@@ -136,3 +136,44 @@ In the `plot` folder, the following visualizations have been generated:
 
 <img src="https://github.com/user-attachments/assets/f38b07a8-3770-4537-a77e-6d104eadfc6a" alt="LifeHistory" width="70%">
 <br/><br/>
+
+
+### Machine Learning Models Outputs
+
+The `ML` folder contains files related to the machine learning models trained by TrackRefiner to predict bacterial behaviors, including division, continuity, and distinguishing between division and continuity links. 
+
+TrackRefiner employs three machine learning models: the `continuity` model, which predicts whether a bacterium will continue its life history; the `division` model, which predicts whether a bacterium will divide and produce daughter cells; and the `division_vs_continuity` model, which distinguishes between divided and non-divided bacteria.
+
+Here is a detailed description of the folder contents:
+
+- Feature Weights Logs ({Model_Type}.{Classifier}.feature_weights_training_all_data.log)
+
+These files highlight the importance (weights) of features used during the training of the machine learning models on the complete dataset.
+
+Examples:
+
+`continuity.LogisticRegression.feature_weights_training_all_data.log.txt` [continuity.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18563181/continuity.LogisticRegression.feature_weights_training_all_data.log.txt)
+
+`division.LogisticRegression.feature_weights_training_all_data.log.txt` [division.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18563186/division.LogisticRegression.feature_weights_training_all_data.log.txt)
+
+
+`division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt` [division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18563190/division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt)
+
+
+- Performance Metrics ({Model_Type}.{Classifier}.performance.csv)
+
+These files summarize the performance of the machine learning models, detailing metrics for different training and evaluation scenarios. For each model type (continuity, division, and division_vs_continuity), two models have been trained: one using the full dataset (**Training on all data**) and another using 80% of the data (**Training on train split**). The performance of the latter model has been also evaluated on the remaining 20% of the data (**Evaluation on test split**). Metrics include:
+
+Total number of samples, number of samples for each class, True negatives (TN), false positives (FP), false negatives (FN), true positives (TP), Accuracy and specificity of the models.
+
+File Examples:
+
+`continuity.LogisticRegression.performance.csv` [continuity.LogisticRegression.performance.csv](https://github.com/user-attachments/files/18564015/continuity.LogisticRegression.performance.csv)
+
+
+`division.LogisticRegression.performance.csv` [division.LogisticRegression.performance.csv](https://github.com/user-attachments/files/18564020/division.LogisticRegression.performance.csv)
+
+
+`division_vs_continuity.LogisticRegression.performance.csv` 
+[division_vs_continuity.LogisticRegression.performance.csv](https://github.com/user-attachments/files/18564024/division_vs_continuity.LogisticRegression.performance.csv)
+
