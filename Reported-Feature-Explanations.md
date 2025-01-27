@@ -201,7 +201,7 @@ The average <a href='Reported-Feature-Explanations#trajectoryx-trajectoryy'>Traj
 ### MotionAlignmentAngle
 The normalized angle (divided by 180°) between The trajectory vector of a link (continuity link or division link) and the average trajectory vector of the source bacterium's neighbors.
 
-**AverageLength**
+### AverageLength
 The average length of a bacterium measured throughout its life history.
 
 **Note**: This value is set for all records associated with the bacterium's lifecycle.
