@@ -104,20 +104,20 @@ In the `plot` folder, the following visualizations have been generated:
 <img src="https://github.com/user-attachments/assets/c8c39a2b-dd49-47bd-978e-57d267341c19" alt="AreaShape_MajorAxisLength" width="70%">
 <br/><br/>
 
-- distribution of the average length of bacteria throughout their life histories. (Filename: `AverageLength.jpg`)
+- distribution of the average length of bacteria throughout their life histories. (Filename: `Average_Length.jpg`)
 
-<img src="https://github.com/user-attachments/assets/beef06b0-cb01-42fb-9900-9f609e9265e5" alt="AverageLength" width="70%">
+<img src="https://github.com/user-attachments/assets/beef06b0-cb01-42fb-9900-9f609e9265e5" alt="Average_Length" width="70%">
 <br/><br/>
 
-- distribution of the elongation rate of bacteria throughout their life histories. (Filename: `elongationRate.jpg`)
+- distribution of the elongation rate of bacteria throughout their life histories. (Filename: `Elongation_Rate.jpg`)
 
-<img src="https://github.com/user-attachments/assets/9240091f-7282-4ad5-b109-94532336131e" alt="elongationRate" width="70%">
+<img src="https://github.com/user-attachments/assets/9240091f-7282-4ad5-b109-94532336131e" alt="Elongation_Rate" width="70%">
 <br/><br/>
 
 
-- distribution of the velocity of bacteria throughout their life histories. (Filename: `velocity.jpg`)
+- distribution of the velocity of bacteria throughout their life histories. (Filename: `Velocity.jpg`)
 
-<img src="https://github.com/user-attachments/assets/17c0d582-0d3e-4957-990e-f04e5f49f16d" alt="velocity" width="70%">
+<img src="https://github.com/user-attachments/assets/17c0d582-0d3e-4957-990e-f04e5f49f16d" alt="Velocity" width="70%">
 <br/><br/>
 
 
