@@ -107,7 +107,7 @@ The angle of motion is defined by the line connecting the center of the target-s
 **Note**: The value is set to **NaN** for **unexpected beginning bacteria** or bacteria in the **first time step** of dataset.
 
 ### Avg_Length_Change_Ratio
-The average Length_Change_Ratio of a bacterium over its life.
+The average <a href='Reported-Feature-Explanations#length_change_ratio'>Length_Change_Ratio</a> of a bacterium over its life.
 
 **Note**: For bacteria with a Life_History of **1**, this value is set to **NaN**.
 
@@ -138,8 +138,8 @@ The length of the bacterium at the **last time step** of its life.
 Properties of the bacterium from the previous time step:
    - Prev_Bacterium_Slope
    - prev_MajorAxisLength (major axis length)
-   - prev_center_x, prev_center_y (center coordinate)
-   - prev_endpoint1_X, prev_endpoint1_Y, prev_endpoint2_X, prev_endpoint2_Y (endpoints)
+   - prev_Center_X, prev_Center_Y (center coordinate)
+   - prev_Endpoint1_X, prev_Endpoint1_Y, prev_Endpoint2_X, prev_Endpoint2_Y (endpoints)
 
 **Notes**: 
    - For daughter bacteria at the moment of division, these parameters correspond to the mother's properties.
@@ -229,7 +229,7 @@ The velocity of a bacterium compared to the previous time step in its life histo
 **Unit:** micrometer per minute
 
 ### Average_Instant_Velocity
-The average <a href='Reported-Feature-Explanations#instantaneousvelocity'>InstantaneousVelocity</a> of a bacterium calculated over its entire life history.
+The average <a href='Reported-Feature-Explanations#instant_velocity'>Instant_Velocity</a> of a bacterium calculated over its entire life history.
 
 **Note**: For bacteria with a life history of one, the value is NaN.
 
