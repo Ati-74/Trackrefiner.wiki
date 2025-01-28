@@ -99,7 +99,7 @@ The ratio of the target bacterium's length to the source bacterium's length in a
    - Bacteria in the first time step of dataset
    - Bacteria with a Life_History of 1
 
-### direction_of_motion
+### Direction_of_Motion
 The angle of motion is defined by the line connecting the center of the target-source in a continuity link or the daughter-mother in a division link.
 
 **Unit**: radians
