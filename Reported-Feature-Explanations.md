@@ -138,8 +138,8 @@ The length of the bacterium at the **last time step** of its life.
 Properties of the bacterium from the previous time step:
    - Prev_Bacterium_Slope
    - Prev_MajorAxisLength (major axis length)
-   - Prev_Center_X, prev_Center_Y (center coordinate)
-   - Prev_Endpoint1_X, prev_Endpoint1_Y, prev_Endpoint2_X, prev_Endpoint2_Y (endpoints)
+   - Prev_Center_X, Prev_Center_Y (center coordinate)
+   - Prev_Endpoint1_X, Prev_Endpoint1_Y, Prev_Endpoint2_X, Prev_Endpoint2_Y (endpoints)
 
 **Notes**: 
    - For daughter bacteria at the moment of division, these parameters correspond to the mother's properties.
