@@ -5,8 +5,7 @@ The output directory of TrackRefiner contains the following files:
 
 This file contains the results of refined bacterial tracking along with additional features calculated for individual bacteria, their life history, or bacterial families.
 
-Example: 
-[Trackrefiner.FilterObjects_Average_analysis.csv](https://github.com/user-attachments/files/18560720/Trackrefiner.FilterObjects_Average_analysis.csv)
+Example: [Trackrefiner.FilterObjects_Average_analysis.csv](https://github.com/user-attachments/files/18580425/Trackrefiner.FilterObjects_Average_analysis.csv)
 
 
 To know more about the features reported in this CSV file, refer to [Reported Feature Explanations](https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations).
@@ -16,8 +15,8 @@ To know more about the features reported in this CSV file, refer to [Reported Fe
 
 This file provides bacterial neighbor information after noise objects have been removed.
 
-Example: 
-[Trackrefiner.FilterObjects_Average_neighbors.csv](https://github.com/user-attachments/files/18560713/Trackrefiner.FilterObjects_Average_neighbors.csv)
+Example: [Trackrefiner.FilterObjects_Average_neighbors.csv](https://github.com/user-attachments/files/18580428/Trackrefiner.FilterObjects_Average_neighbors.csv)
+
 
 ### TrackRefiner Link Modification Log
 
@@ -26,7 +25,7 @@ Example:
 This file provides information on objects that have been identified as noise and removed by TrackRefiner, bacteria whose links have been modified or removed (flagged as unexpected beginning or unexpected end) by TrackRefiner, and bacteria that lacked links in the CellProfiler output and for which TrackRefiner was unable to create new links.
 
 Example: 
-[Trackrefiner.FilterObjects_Average_logs.csv](https://github.com/user-attachments/files/18560891/Trackrefiner.FilterObjects_Average_logs.csv)
+[Trackrefiner.FilterObjects_Average_logs.csv](https://github.com/user-attachments/files/18580427/Trackrefiner.FilterObjects_Average_logs.csv)
 
 
 **Explanation of Flags in this File**:
@@ -94,7 +93,8 @@ The total duration of the process in the format _day:hours:minutes:seconds_.
 
 Maximum and average CPU and memory usage during the execution of TrackRefiner.
 
-Example: [log.txt](https://github.com/user-attachments/files/18562167/log.txt)
+Example: [log.txt](https://github.com/user-attachments/files/18580441/log.txt)
+
 
 ### plots
 In the `plot` folder, the following visualizations have been generated:
