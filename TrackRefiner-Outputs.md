@@ -58,7 +58,7 @@ If `True`, the link of this bacterium to the previous time step has been modifie
 Seeing a bacterium flagged as an unexpected beginning or unexpected end does not necessarily indicate an error. In scenarios such as microfluidic experiments or due to segmentation issues, bacteria may reasonably lack links to previous or next-time steps.
 
 ### TrackRefiner Processing Log
-- log.csv
+- log.txt
 
 This file provides a detailed log of the processing steps during TrackRefiner's execution. Users can find the following information in this file:
 
