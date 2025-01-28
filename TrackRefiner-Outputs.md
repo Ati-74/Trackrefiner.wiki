@@ -152,12 +152,16 @@ These files highlight the importance (weights) of features used during the train
 
 Examples:
 
-`continuity.LogisticRegression.feature_weights_training_all_data.log.txt` [continuity.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18563181/continuity.LogisticRegression.feature_weights_training_all_data.log.txt)
+`continuity.LogisticRegression.feature_weights_training_all_data.log.txt` 
+[continuity.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18580461/continuity.LogisticRegression.feature_weights_training_all_data.log.txt)
 
-`division.LogisticRegression.feature_weights_training_all_data.log.txt` [division.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18563186/division.LogisticRegression.feature_weights_training_all_data.log.txt)
+
+`division.LogisticRegression.feature_weights_training_all_data.log.txt` 
+[division.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18580468/division.LogisticRegression.feature_weights_training_all_data.log.txt)
 
 
-`division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt` [division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18563190/division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt)
+`division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt` 
+[division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt](https://github.com/user-attachments/files/18580470/division_vs_continuity.LogisticRegression.feature_weights_training_all_data.log.txt)
 
 
 - Performance Metrics ({Model_Type}.{Classifier}.performance.csv)
