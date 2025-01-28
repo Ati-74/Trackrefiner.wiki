@@ -20,7 +20,7 @@ The ID of the mother bacterium.
 
 **Note**: For bacteria existing in the first time step or with unexpected beginnings, this value is set to **0**.
 
-### Division_Flag
+### divideFlag
 Indicates whether a bacterium has undergone cell division:
    - **True**: Division occurred. This value is set for all records associated with the bacterium's lifecycle.
    - **False**: Division did not occur.
