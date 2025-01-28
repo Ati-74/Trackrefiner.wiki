@@ -80,7 +80,7 @@ The slope of the line formed by the bacterium's endpoints.
 **Note:** For vertical lines, this value is set to NaN.
 
 ### Orientation_Angle_Between_Slopes
-The orientation angle between the <a href='Reported-Feature-Explanations#bacteria_slope'>Bacteria_Slope</a> of:
+The orientation angle between the <a href='Reported-Feature-Explanations#bacterium_slope'>Bacteria_Slope</a> of:
    - The target bacterium and the source bacterium in a continuity link
    - The daughter bacterium and the mother bacterium in a division link
 
