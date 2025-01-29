@@ -95,7 +95,8 @@ trackrefiner-cli -i Cellprofiler_Omnipose_output_K12/FilterObjects.csv \
 
 Alternatively, to use the GUI, TrackRefiner can be run on the K12 dataset by configuring the parameters as shown in the following image:
 
-<img src="https://github.com/user-attachments/assets/ab99fa4d-73d9-4df0-ba45-8f34d5898da2" alt="image" width="40%"/>
+<img src="https://github.com/user-attachments/assets/cec3d283-819f-433e-ace5-cffbe2c41a3d" alt="image" width="40%"/>
+
 
 
 <br/><br/>
