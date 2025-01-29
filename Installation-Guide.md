@@ -2,12 +2,23 @@ To ensure a hassle-free setup and prevent potential conflicts with other tools, 
 
 Here's how you can set it up:
 
-### Create a Conda Environment (optional but recommended)
+## Create a Conda Environment (optional but recommended)
 Create a new environment named Trackrefiner by running the following command in your terminal:
 ```
 conda create -n Trackrefiner
 conda activate Trackrefiner
 ```
+
+
+## Option 1: Install via pip (Recommended)
+You can install TrackRefiner directly using pip:
+
+```
+pip install TrackRefiner
+```
+
+## Option 2: Install from Source
+TrackRefiner can also be installed from source by following these steps:
 
 ### Clone the TrackRefiner Repository
 Use the Git command to clone the TrackRefiner repository to your local machine:
