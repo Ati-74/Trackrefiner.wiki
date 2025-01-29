@@ -1,14 +1,13 @@
 ### How to Run TrackRefiner
 
 TrackRefiner can be executed in two different ways:
--   **Command-Line Interface (CLI)**: Navigate to the `script` directory and run the script named <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py'>trackrefinerCLI.py</a>
+-   **Command-Line Interface (CLI)**: `trackrefiner-cli`
 
 You can see the input parameters of Trackrefiner by using the following command:
 ```
-python trackrefinerCLI.py -h
+trackrefiner-cli -h
 ```
--   **Graphical User Interface (GUI)**: Navigate to the `script` directory and run the script named <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py'>trackrefinerGUI.py</a>
-
+-   **Graphical User Interface (GUI)**: `trackrefiner-gui`
 
 ### Required and Optional Parameters
 Below are the parameters used in both the CLI and GUI, along with their corresponding GUI field labels:
