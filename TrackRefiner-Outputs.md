@@ -8,7 +8,7 @@ This file contains the results of refined bacterial tracking along with addition
 Example: [Trackrefiner.FilterObjects_Average_analysis.csv](https://github.com/user-attachments/files/18580425/Trackrefiner.FilterObjects_Average_analysis.csv)
 
 
-To know more about the features reported in this CSV file, refer to [Reported Feature Explanations](https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations).
+To know more about the features reported in this CSV file, refer to [Reported Feature Explanations](Reported-Feature-Explanations).
 
 ### Bacterial Neighbor Information File
 - TrackRefiner.{<i>CellProfiler_Output_CSV_File_Name</i>}_{<i>Elongation_Rate_Method</i>}<b>_neighbors</b>.csv
@@ -93,7 +93,8 @@ The total duration of the process in the format _day:hours:minutes:seconds_.
 
 Maximum and average CPU and memory usage during the execution of TrackRefiner.
 
-Example: [log.txt](https://github.com/user-attachments/files/18580441/log.txt)
+Example: 
+[log.txt](https://github.com/user-attachments/files/18586046/log.txt)
 
 
 ### plots
@@ -212,7 +213,7 @@ File Examples:
 
 ### pickle_files
 
-The pickle_files directory is created by Trackrefiner if you enable the option to save results in `.pickle` format. This happens when you pass the `-k` or `--save_pickle` argument to the <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py'>Trackrefiner CLI version</a> or select the `Save in .pickle format` option in the <a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py'>GUI</a>.
+The pickle_files directory is created by Trackrefiner if you enable the option to save results in `.pickle` format. This happens when you pass the `-k` or `--save_pickle` argument to the `trackrefiner-cli` or select the `Save in .pickle format` option in the `trackrefiner-gui`.
 
 Example: [pickle_files.zip](https://github.com/user-attachments/files/18565780/pickle_files.zip)
 
