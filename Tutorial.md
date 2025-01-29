@@ -22,13 +22,13 @@ Additionally, you can crop the region of interest (ROI) in your images using Ima
 
 
 ### 1.2 Remove Jitter
-Jitter can significantly affect tracking accuracy. To reduce jitter, you can use the following script provided by TrackRefiner (<a href='https://github.com/Ati-74/Trackrefiner/blob/main/script/jitterRemover.py'> jitterRemover.py</a>):
+Jitter can significantly affect tracking accuracy. To reduce jitter, you can use the following script provided by TrackRefiner `trackrefiner-jitter-remover`:
 
 ```
-python jitterRemover.py -i raw_images_K12 -o modified_images_K12
+trackrefiner-jitter-remover -i raw_images_K12 -o modified_images_K12
 ```
 
-In this script, the `-i` argument specifies the folder containing your input images, which can be the output from the <a href='https://github.com/Ati-74/Trackrefiner/wiki/Tutorial#11-enhancing-image-quality'>Enhancing Image Quality</a> step or your raw images if their quality is sufficient. The `-o` argument defines the output directory where the corrected images will be saved. This script removes jitter from the specified folder of images using phase cross-correlation and saves the aligned images to the designated output directory.
+In this script, the `-i` argument specifies the folder containing your input images, which can be the output from the <a href='Tutorial#11-enhancing-image-quality'>Enhancing Image Quality</a> step or your raw images if their quality is sufficient. The `-o` argument defines the output directory where the corrected images will be saved. This script removes jitter from the specified folder of images using phase cross-correlation and saves the aligned images to the designated output directory.
 
 **Note:** If the amount of jitter in your images is high, this script will reduce it but may not completely eliminate it. It’s a good idea to visually inspect your images before and after jitter removal to evaluate the improvements.
 
@@ -78,19 +78,19 @@ Before running TrackRefiner, it is important to account for aspects that may inf
 ### How to Run TrackRefiner
 Installation Instructions for TrackRefiner
 
-To install TrackRefiner, please follow the instructions on the [Installation-Guide](https://github.com/Ati-74/Trackrefiner/wiki/Installation-Guide).
+To install TrackRefiner, please follow the instructions on the [Installation-Guide](Installation-Guide).
 
 TrackRefiner can be run in two ways:
-- Command-Line Interface (CLI) [trackrefinerCLI.py](https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerCLI.py)
-- Graphical User Interface (GUI) [trackrefinerGUI.py](https://github.com/Ati-74/Trackrefiner/blob/main/script/trackrefinerGUI.py)
+- Command-Line Interface (CLI) `trackrefiner-cli`
+- Graphical User Interface (GUI) `trackrefiner-gui`
 
-For detailed information about TrackRefiner's input parameters, please refer to the <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#required-and-optional-parameters'>Required and Optional Parameters</a>.
+For detailed information about TrackRefiner's input parameters, please refer to the <a href='How-to-Run-TrackRefiner#required-and-optional-parameters'>Required and Optional Parameters</a>.
 
 To process the K12 dataset using the CLI version of TrackRefiner, the following command has been used:
 ```
-python trackrefinerCLI.py -i Cellprofiler_Omnipose_output_K12/FilterObjects.csv \
-                          -s Cellprofiler_Omnipose_output_K12/objects/ \
-                          -n Cellprofiler_Omnipose_output_K12/Object relationships.csv -t 3 -d 20
+trackrefiner-cli -i Cellprofiler_Omnipose_output_K12/FilterObjects.csv \
+                 -s Cellprofiler_Omnipose_output_K12/objects/ \
+                 -n Cellprofiler_Omnipose_output_K12/Object relationships.csv -t 3 -d 20
 ```
 
 Alternatively, to use the GUI, TrackRefiner can be run on the K12 dataset by configuring the parameters as shown in the following image:
@@ -105,7 +105,7 @@ The results of TrackRefiner on the K12 dataset can be downloaded from
 
 **Note 1: Handling Dynamic ROI in Images**
 
-When the region of interest (ROI) in your images changes over time due to frame movement, objects outside the dynamic ROI may still appear in the results. Since the ROI is dynamic, excluding these objects during preprocessing through cropping might not be feasible. To address this issue, you can define either a static ROI for all images or a dynamic ROI for each image using the <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#boundary-limits-optional'>Boundary Limits</a> and <a href='https://github.com/Ati-74/Trackrefiner/wiki/How-to-Run-TrackRefiner#dynamic-boundaries-optional'>Dynamic Boundaries</a> parameters of TrackRefiner.
+When the region of interest (ROI) in your images changes over time due to frame movement, objects outside the dynamic ROI may still appear in the results. Since the ROI is dynamic, excluding these objects during preprocessing through cropping might not be feasible. To address this issue, you can define either a static ROI for all images or a dynamic ROI for each image using the <a href='How-to-Run-TrackRefiner#boundary-limits-optional'>Boundary Limits</a> and <a href='How-to-Run-TrackRefiner#dynamic-boundaries-optional'>Dynamic Boundaries</a> parameters of TrackRefiner.
 
 ### TrackRefiner Outputs
-To become more familiar with the outputs of TrackRefiner, refer to the the <a href='https://github.com/Ati-74/Trackrefiner/wiki/TrackRefiner-Outputs'>TrackRefiner Outputs</a>.
+To become more familiar with the outputs of TrackRefiner, refer to the the <a href='TrackRefiner-Outputs'>TrackRefiner Outputs</a>.
