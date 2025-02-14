@@ -1,6 +1,6 @@
 To install TrackRefiner, three different methods are available:
 
-## Option 1: Install via Conda
+## Option 1: Install via Conda (Recommended)
 You can install TrackRefiner using Conda with the following command:
 
 ```
@@ -21,7 +21,7 @@ conda activate Trackrefiner
 ```
 
 
-## Option 2: Install via pip (Recommended)
+## Option 2: Install via pip
 You can install TrackRefiner directly using pip:
 
 ```
