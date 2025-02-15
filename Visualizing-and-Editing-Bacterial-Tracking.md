@@ -66,7 +66,7 @@ Clicking this button opens a window for modifying bacterial tracking by creating
 <br/><br/>
 
 
-**Inputs for Editing Tracking Data:**
+**Inputs for Editing Tracking Information:**
 - Target Bacteria Time Step(s) (comma-separated):
 
 A list of time steps for the target bacteria, separated by `,`. Fill this field if you want to create or remove a link.
@@ -77,7 +77,7 @@ Target bacteria refers to the bacteria you want to create a link to or remove a 
 If they are in different time steps, you must specify the time step of each bacterium, even if some are in the same time step.
 - Target Bacteria ID(s) (comma-separated):
 
-A list of target bacteria Ids, separated by `,`. Fill this field if you want to create or remove a link.
+A list of target bacteria <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>Ids</a>, separated by `,`. Fill this field if you want to create or remove a link.
 - Source Bacteria Time Step(s) (comma-separated):
 
 A list of time steps for the source bacteria, separated by `,`.
@@ -95,8 +95,8 @@ After filling in the required fields (if you only want to remove links, you only
 
 Once you have modified the links, you need to fill in the following inputs:
 
-- Time interval between frames (in minutes)
+- Interval Time: Time interval between frames (in minutes)
 - Elongation Rate Method: Choose the method to calculate elongation rate – Average or Linear Regression.
 - Save Pickle (optional): Select this option if you want to save the results in `.pickle` format.
 
-Finally, Click on `Save Refinement`. The refined tracking results will be saved in the directory of the TrackRefiner Refined Tracking CSV File.
+Finally, click on `Save Refinement`. The refined tracking results will be saved in the directory of the `TrackRefiner Refined Tracking CSV File` you specified earlier.
