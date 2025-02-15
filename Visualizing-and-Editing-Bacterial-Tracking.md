@@ -28,8 +28,8 @@ Each bacterium is represented as a 2D cylinder (line) in green by default. Each 
 
 **Double-clicking** on a bacterium displays detailed information, including:
 - Object number
-- <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>Id</a>
-- <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#parent_id'>Parent id</a>
+- <a href='Reported-Feature-Explanations#id'>Id</a>
+- <a href='Reported-Feature-Explanations#parent_id'>Parent id</a>
 
 ### Show Two Specific Time Steps
 This button enables users to focus on two consecutive time steps to monitor bacterial tracking between them.
@@ -45,8 +45,8 @@ After clicking this button, a new window appears with the following inputs:
 Additionally, you can focus on the tracking of specific bacteria by filling in the following options:
 
 - **Bacteria Object Number(s) (comma-separated)**: `ObjectNumber` of the bacteria to be considered.
-- **Bacteria ID(s) (comma-separated)**: <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>id</a> of the bacteria to be considered.
-- **Bacteria Parent ID(s) (comma-separated)**: <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#parent_id'>parent id</a> of the bacteria to be considered.
+- **Bacteria ID(s) (comma-separated)**: <a href='Reported-Feature-Explanations#id'>id</a> of the bacteria to be considered.
+- **Bacteria Parent ID(s) (comma-separated)**: <a href='Reported-Feature-Explanations#parent_id'>parent id</a> of the bacteria to be considered.
 - **Neighbor Distance (unit: µm)**: The maximum distance (in micrometers) to identify bacterial neighbors. This option is useful when you select specific bacteria using one of the options mentioned above and, in addition, want to view the tracking of their neighbors. By default, the neighbors of bacteria are shown based on the Neighbor CSV file you imported earlier. However, you can set a maximum distance here if the Neighbor CSV file doesn't provide the specific tracking details you want to see.
 - **Visualization Modes**: Users can choose between two visualization modes:
 1. **Two Different Slides (Default)**: Displays bacteria in **Time Step 1** and **Time Step 2** in separate windows.
@@ -56,8 +56,8 @@ After configuring these options, click the **Show** button to see the result of 
 
 **Double-clicking** on a bacterium displays detailed information, including:
 - Object number
-- <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>Id</a>
-- <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#parent_id'>Parent id</a>
+- <a href='Reported-Feature-Explanations#id'>Id</a>
+- <a href='Reported-Feature-Explanations#parent_id'>Parent id</a>
 
 ### Refine Bacterial Tracking
 Clicking this button opens a window for modifying bacterial tracking by creating or removing links.
@@ -77,7 +77,7 @@ Target bacteria refers to the bacteria you want to create a link to or remove a 
 If they are in different time steps, you must specify the time step of each bacterium, even if some are in the same time step.
 - Target Bacteria ID(s) (comma-separated):
 
-A list of target bacteria <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>Ids</a>, separated by `,`. Fill this field if you want to create or remove a link.
+A list of target bacteria <a href='Reported-Feature-Explanations#id'>Ids</a>, separated by `,`. Fill this field if you want to create or remove a link.
 - Source Bacteria Time Step(s) (comma-separated):
 
 A list of time steps for the source bacteria, separated by `,`.
