@@ -52,4 +52,9 @@ Additionally, you can focus on the tracking of specific bacteria by filling in t
 1. **Two Different Slides (Default)**: Displays bacteria in **Time Step 1** and **Time Step 2** in separate windows.
 2. **Slide Show**: Displays both time steps in one window, allowing navigation using the scrollbar.
 
-After configuring these options, click the **Show** button to visualize the results.
+After configuring these options, click the **Show** button to see the result of the visualization.
+
+**Double-clicking** on a bacterium displays detailed information, including:
+- Object number
+- <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>Id</a>
+- <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#parent_id'>Parent id</a>
