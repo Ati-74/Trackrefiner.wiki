@@ -58,3 +58,45 @@ After configuring these options, click the **Show** button to see the result of 
 - Object number
 - <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#id'>Id</a>
 - <a href='https://github.com/Ati-74/Trackrefiner/wiki/Reported-Feature-Explanations#parent_id'>Parent id</a>
+
+### Refine Bacterial Tracking
+Clicking this button opens a window for modifying bacterial tracking by creating or removing links.
+
+<img src="https://github.com/user-attachments/assets/3c549077-5226-4834-a587-6b9b4590e76e" alt="image" width="50%"/>
+<br/><br/>
+
+
+**Inputs for Editing Tracking Data:**
+- Target Bacteria Time Step(s) (comma-separated):
+
+A list of time steps for the target bacteria, separated by `,`. Fill this field if you want to create or remove a link.
+
+Target bacteria refers to the bacteria you want to create a link to or remove a link from.
+
+**Note**: If all target bacteria are in the same time step, you don’t need to specify their time step for each one individually.
+If they are in different time steps, you must specify the time step of each bacterium, even if some are in the same time step.
+- Target Bacteria ID(s) (comma-separated):
+
+A list of target bacteria Ids, separated by `,`. Fill this field if you want to create or remove a link.
+- Source Bacteria Time Step(s) (comma-separated):
+
+A list of time steps for the source bacteria, separated by `,`.
+
+Source bacteria refers to the bacteria from which you want to create a link to the target bacteria.
+
+**Note**: If all source bacteria are in the same time step, you don’t need to specify their time step for each one individually.
+If they are in different time steps, you must specify the time step for each bacterium, even if some are in the same time step.
+
+
+After filling in the required fields (if you only want to remove links, you only need to fill **Target Bacteria Time Step(s)** and **Target Bacteria ID(s)**), you can click on:
+
+- Remove Links: To remove links from the target bacteria.
+- Create Links: To create links from the source bacteria to the target bacteria
+
+Once you have modified the links, you need to fill in the following inputs:
+
+- Time interval between frames (in minutes)
+- Elongation Rate Method: Choose the method to calculate elongation rate – Average or Linear Regression.
+- Save Pickle (optional): Select this option if you want to save the results in `.pickle` format.
+
+Finally, Click on `Save Refinement`. The refined tracking results will be saved in the directory of the TrackRefiner Refined Tracking CSV File.
